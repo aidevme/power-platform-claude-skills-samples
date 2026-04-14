@@ -1,0 +1,23 @@
+# Claude skills and configuration
+.claude/
+
+# Todo folder
+todo/
+
+# tests folder
+tests/
+
+# Build outputs
+bin/
+obj/
+*.dll
+*.pdb
+*.exe
+
+# Coverage reports
+coverage/
+coverage-report/
+TestResults/
+*.coverage
+*.coveragexml
+**/coverage.cobertura.xml
